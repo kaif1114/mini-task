@@ -1,0 +1,14 @@
+[
+  {
+    "event_id": "2",
+    "comment_id": "1",
+    "status": "attributed",
+    "window_hours": 23
+  },
+  {
+    "event_id": "3",
+    "comment_id": null,
+    "status": "not_attributed",
+    "window_hours": null
+  }
+]
